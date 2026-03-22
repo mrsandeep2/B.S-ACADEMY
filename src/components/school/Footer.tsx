@@ -15,7 +15,7 @@ const Footer = () => {
                 <GraduationCap className="h-6 w-6 text-accent" />
               </div>
               <div>
-                <span className="font-display text-xl font-bold leading-tight">B.S Academy</span>
+                <span className="font-display text-xl font-bold leading-tight">BAL SANSKAR ACADEMY</span>
               </div>
             </div>
             <p className="text-primary-foreground/60 text-sm leading-relaxed font-body max-w-xs">
@@ -113,7 +113,7 @@ const Footer = () => {
               ))}
             </div>
             <p className="text-xs text-primary-foreground/40 font-body">
-              © 2026 B.S Academy. All rights reserved.
+              © 2026 BAL SANSKAR ACADEMY. All rights reserved.
             </p>
           </div>
         </div>
