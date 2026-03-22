@@ -1,0 +1,1 @@
+ALTER TABLE public.teachers ADD COLUMN IF NOT EXISTS is_mentor boolean NOT NULL DEFAULT false;

@@ -1,0 +1,1 @@
+DELETE FROM public.hero_banners WHERE id = 'e8ed82fa-e5d3-4325-9a2e-2e880150fa27';

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>B.S Academy - Jamunia Jagdishpur</title>
+    <meta name="description" content="B.S Academy - Nurturing Young Minds with Quality Education in Jamunia Jagdishpur, West Champaran, Bihar" />
+    <meta name="author" content="B.S Academy" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+
+    <meta property="og:title" content="B.S Academy - Jamunia Jagdishpur" />
+    <meta property="og:description" content="Nurturing Young Minds with Quality Education since 2010" />
+    <meta property="og:type" content="website" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <style>
+      html {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Inter', sans-serif;
+      }
+
+      #boot-loader {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        background: linear-gradient(145deg, #0a0f1f 0%, #1a3a5a 35%, #0d4a3a 100%);
+      }
+
+      #boot-loader.boot-loader-hide {
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 280ms cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      #lottie-container {
+        width: 400px;
+        height: 400px;
+        max-width: 90vw;
+        max-height: 90vh;
+      }
+
+      #loader-shell {
+        position: relative;
+        width: 400px;
+        height: 400px;
+        max-width: 90vw;
+        max-height: 90vh;
+      }
+
+      #loader-brand {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        pointer-events: none;
+        font-family: 'Playfair Display', Georgia, serif;
+        font-size: clamp(1rem, 2.4vw, 1.45rem);
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        color: #ffffff;
+        text-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+      }
+
+      #loader-brand span {
+        padding: 0.4rem 0.8rem;
+        border-radius: 999px;
+        background: rgba(10, 15, 31, 0.38);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        backdrop-filter: blur(2px);
+      }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+  </head>
+
+  <body style="margin: 0; padding: 0; background: #0a0f1f; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;">
+    <div id="boot-loader">
+      <div id="loader-shell">
+        <div id="lottie-container"></div>
+        <div id="loader-brand"><span>B.S ACADEMY</span></div>
+      </div>
+    </div>
+
+    <div id="root" style="min-height: 100vh;"></div>
+    
+    <script>
+      // Initialize Lottie animation before React
+      if (window.lottie) {
+        const lottieInstance = window.lottie.loadAnimation({
+          container: document.getElementById('lottie-container'),
+          renderer: 'svg',
+          loop: false,
+          autoplay: true,
+          path: '/loading.json'
+        });
+
+        // loading.json plays in 2.5s by default; slow to 3s for a full visible orbit.
+        lottieInstance.setSpeed(0.8333);
+      }
+    </script>
+    
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
